@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ClubJoin | Discover Your Community</title>
+
+    <!-- Apply saved theme before the page paints (no flash) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem("theme");
+                if (!t) {
+                    t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                }
+                document.documentElement.setAttribute("data-theme", t);
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <h2>✦ ClubJoin</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#clubs">Explore Clubs</a>
+            <a href="#register">Register</a>
+        </div>
+
+        <div class="nav-actions">
+            <button type="button" class="theme-toggle" id="themeToggle"
+                aria-label="Switch between light and dark theme">
+                <span>🌙</span>
+            </button>
+            <a href="#register" class="nav-button">Join Now ↗</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <!-- Floating gradient blobs -->
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+
+        <div class="hero-content hero-anim">
+
+            <span class="tag">YOUR CAMPUS. YOUR COMMUNITY.</span>
+
+            <h1>
+                Find Your People.
+                <span>Discover Your Passion.</span>
+            </h1>
+
+            <p>
+                College is more than classrooms.
+                Explore your interests, meet amazing people
+                and become part of something special.
+            </p>
+
+            <a href="#clubs" class="hero-button">
+                Explore Clubs →
+            </a>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="circle">✦</div>
+            <div class="floating-card">
+                🎨 &nbsp; Create. Connect. Grow.
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Club Section -->
+    <section class="clubs-section" id="clubs">
+
+        <div class="section-heading reveal">
+            <span>FIND YOUR COMMUNITY</span>
+            <h2>There's a Club for Everyone.</h2>
+            <p>Choose what excites you. Start your journey today.</p>
+        </div>
+
+        <div class="club-grid" data-stagger>
+
+            <div class="club-card tech">
+                <div class="club-icon">💻</div>
+                <h3>Technical Club</h3>
+                <p>Build, innovate and explore the world of technology.</p>
+                <button class="join-button" data-club="Technical Club">
+                    Join Club ↗
+                </button>
+            </div>
+
+            <div class="club-card photo">
+                <div class="club-icon">📸</div>
+                <h3>Photography Club</h3>
+                <p>Capture beautiful moments and tell stories.</p>
+                <button class="join-button" data-club="Photography Club">
+                    Join Club ↗
+                </button>
+            </div>
+
+            <div class="club-card music">
+                <div class="club-icon">🎵</div>
+                <h3>Music Club</h3>
+                <p>Express yourself through rhythm and melody.</p>
+                <button class="join-button" data-club="Music Club">
+                    Join Club ↗
+                </button>
+            </div>
+
+            <div class="club-card dance">
+                <div class="club-icon">💃</div>
+                <h3>Dance Club</h3>
+                <p>Move with confidence and celebrate creativity.</p>
+                <button class="join-button" data-club="Dance Club">
+                    Join Club ↗
+                </button>
+            </div>
+
+            <div class="club-card sports">
+                <div class="club-icon">🏆</div>
+                <h3>Sports Club</h3>
+                <p>Challenge yourself, compete and grow together.</p>
+                <button class="join-button" data-club="Sports Club">
+                    Join Club ↗
+                </button>
+            </div>
+
+            <div class="club-card literary">
+                <div class="club-icon">📚</div>
+                <h3>Literary Club</h3>
+                <p>Discover the power of words and imagination.</p>
+                <button class="join-button" data-club="Literary Club">
+                    Join Club ↗
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration-section" id="register">
+
+        <div class="registration-info reveal">
+
+            <span class="tag">YOUR NEXT CHAPTER STARTS HERE</span>
+
+            <h2>Ready to Find Your Tribe?</h2>
+
+            <p>
+                Take the first step. Register for your favourite
+                club and discover opportunities beyond academics.
+            </p>
+
+            <div class="highlight">
+                ✨ Explore your interests
+            </div>
+
+            <div class="highlight">
+                🤝 Meet like-minded people
+            </div>
+
+            <div class="highlight">
+                🚀 Learn, create and grow
+            </div>
+
+        </div>
+
+        <div class="form-card reveal">
+
+            <h2>Join Our Community</h2>
+            <p class="form-subtitle">Fill in your details below.</p>
+
+            <form id="registrationForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+
+                <label>Department</label>
+                <select id="department" required>
+                    <option value="">Choose your department</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>EEE</option>
+                    <option>IT</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                </select>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="you@example.com" required>
+
+                <label>Select Your Club</label>
+                <select id="club" required>
+                    <option value="">Choose a club</option>
+                    <option>Technical Club</option>
+                    <option>Photography Club</option>
+                    <option>Music Club</option>
+                    <option>Dance Club</option>
+                    <option>Sports Club</option>
+                    <option>Literary Club</option>
+                </select>
+
+                <button type="submit" class="submit-button">
+                    Complete Registration →
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Registered Students -->
+    <section class="students-section">
+
+        <div class="section-heading reveal">
+            <span>OUR COMMUNITY</span>
+            <h2>Meet Our Members</h2>
+            <p>Students who have already joined the community.</p>
+        </div>
+
+        <div class="counter reveal">
+            <span>👥</span>
+            <div>
+                <h2 id="total">0</h2>
+                <p>Total Registrations</p>
+            </div>
+        </div>
+
+        <div id="studentList" class="student-grid">
+            <p>No registrations yet. Be the first!</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>✦ ClubJoin</h2>
+        <p>Find your passion. Build your community.</p>
+        <p class="copyright">
+            © 2026 ClubJoin. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
